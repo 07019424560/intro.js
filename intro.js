@@ -1,7 +1,7 @@
-const name = "David"; 
+const name ="Oluwasanmi  David";
 const age = 17;
-const favoriteTool = "VS Code";
+const favouritelCodingTool = "VS Code";
 
-console.log(`Name: ${name}`);
-console.log(`Age: ${age}`);
-console.log(`Favorite coding tool: ${favoriteTool}`);
+console.log('Name: ${name}');
+console.log('Age:${age}');
+console.log('FavouriteCodingTool:${favouriteCodingTool}');
